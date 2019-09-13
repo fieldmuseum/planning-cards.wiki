@@ -7,7 +7,7 @@ The aim of these exercises is to understand the relationships between the groups
 
 Based on your scenario or use-case you will do this in 4 steps:
 
-   a) PICK GOALS AND ASSIGN TASKS - Start by laying out the goals cards and assigning the tasks that will need to be carried out in order to achieve the goals.
+   a) PICK GOALS AND ASSIGN TASKS - Start by choosing the goals that need to be achieved then assign the tasks that will need to be carried out in order to achieve the goals.
 
    b) DETERMINE STAKEHOLDERS AND ASSIGN AFFILIATIONS - Next lay out the Affiliation cards in a cirlce. Place the stakeholder cards beside the affiliation that is most fitting.
 
