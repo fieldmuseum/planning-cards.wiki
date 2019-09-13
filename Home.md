@@ -7,24 +7,29 @@ The aim of these exercises is to understand the relationships between the groups
 
 Based on your scenario or use-case you will do this in 5 steps:
 
-   1) PICK GOALS AND ASSIGN TASKS - Start by choosing the goals that need to be achieved then assign the tasks that will need to be carried out in order to achieve the goals.
+###    1) PICK GOALS AND ASSIGN TASKS
+Start by choosing the goals that need to be achieved then assign the tasks that will need to be carried out in order to achieve the goals.
 
 ![mobilisation planning excercise step 1](https://github.com/fieldmuseum/planning-cards/blob/master/1_GOALS2TASKS.jpg)
 
-   2) DETERMINE STAKEHOLDERS AND ASSIGN AFFILIATIONS - Next lay out the Affiliation cards in a cirlce. Decide which  stakeholders have a part to play (however small) in the project and place them beside the affiliation that is most fitting.
+###    2) DETERMINE STAKEHOLDERS AND ASSIGN AFFILIATIONS 
+Now lay out the Affiliation cards in a cirlce. Decide which  stakeholders have a part to play (however small) in the project and place them beside the affiliation that is most fitting.
 
 ![mobilisation planning exercise step 2a](https://github.com/fieldmuseum/planning-cards/blob/master/2a_AFFILIATIONS.jpg)
 ![mobilisation planning exercise step 2b](https://github.com/fieldmuseum/planning-cards/blob/master/2b_STAKEHOLDERS2AFFILIATIONS.jpg)
 
-   3) SELECT ROLES AND ASSIGN TO STAKEHOLDERS  - Assign roles to stakeholder group
+###    3) SELECT ROLES AND ASSIGN TO STAKEHOLDERS  
+Assign roles to stakeholder group
 
 ![mobilisation planning exercise step 3](https://github.com/fieldmuseum/planning-cards/blob/master/3_ROLES2STAKEHOLDERS.jpg)
 
-   4) ASSIGN TASKS to ROLES - Set the goal cards aside for the second exercise, do not put them away. Now shift the tasks that you selected in (a) and assign them to the role(s) who will actually carry them out. 
+###    4) ASSIGN TASKS to ROLES
+Set the goal cards aside for the second exercise, do not put them away. Now shift the tasks that you selected in (a) and assign them to the role(s) who will actually carry them out. 
 
 ![mobilisation planning exercise step 4](https://github.com/fieldmuseum/planning-cards/blob/master/4_TASKS2ROLES.jpg)
 
-   5) ARRANGE TASKS INTO STAGES - Select and lay out the set of stage cards that you want to use (either "SIMPLE" or "PMBoK"). Now assign the tasks to the stage during which they will be carried out.   
+###    5) ARRANGE TASKS INTO STAGES
+Select and lay out the set of stage cards that you want to use (either "SIMPLE" or "PMBoK"). Now assign the tasks to the stage during which they will be carried out.   
 
 ![mobilisation planning exercise step 5a](https://github.com/fieldmuseum/planning-cards/blob/master/5a_STAGES.jpg)
 ![mobilisation planning exercise step 5b](https://github.com/fieldmuseum/planning-cards/blob/master/5b_TASKS2STAGES.jpg)
