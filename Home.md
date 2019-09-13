@@ -7,7 +7,9 @@ The aim of these exercises is to understand the relationships between the groups
 
 Based on your scenario or use-case you will do this in 5 steps:
 
-   a) PICK GOALS AND ASSIGN TASKS - Start by choosing the goals that need to be achieved then assign the tasks that will need to be carried out in order to achieve the goals.
+   1) PICK GOALS AND ASSIGN TASKS - Start by choosing the goals that need to be achieved then assign the tasks that will need to be carried out in order to achieve the goals.
+
+![mobilisation planning step 1](https://github.com/fieldmuseum/planning-cards/blob/master/1_GOALS2TASKS.jpg)
 
    b) DETERMINE STAKEHOLDERS AND ASSIGN AFFILIATIONS - Next lay out the Affiliation cards in a cirlce. Decide which  stakeholders have a part to play (however small) in the project and place them beside the affiliation that is most fitting.
 
