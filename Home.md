@@ -2,7 +2,7 @@
 
 There are 2 exercises:
 
-## 1. Mobilisation
+## A. Mobilisation
 The aim of these exercises is to understand the relationships between the groups of people that will be involved with, and have an affect on, your data mobilisation project (either directly or indirectly). If you are doing this as a group you will need to agree at each step before proceeding. Remember though that you can always go back and rearrange things is you need to! That's why it's called planning...
 
 Based on your scenario or use-case you will do this in 5 steps:
@@ -34,4 +34,4 @@ Select and lay out the set of stage cards that you want to use (either "SIMPLE" 
 ![mobilisation planning exercise step 5a](https://github.com/fieldmuseum/planning-cards/blob/master/5a_STAGES.jpg)
 ![mobilisation planning exercise step 5b](https://github.com/fieldmuseum/planning-cards/blob/master/5b_TASKS2STAGES.jpg)
 
-## 2. Node Manager
+## B. Node Manager
