@@ -13,9 +13,9 @@ Based on your scenario or use-case you will do this in 4 steps:
 
    c) SELECT ROLES AND ASSIGN TO STAKEHOLDERS  - Assign roles to stakeholder group
 
-   b) ASSIGN TASKS to ROLES - Shift the tasks that you selected in (a) and assign them to the role(s) who will actually carry them out. 
+   b) ASSIGN TASKS to ROLES - Set the goal cards aside for the second exercise, do not put them away. Now shift the tasks that you selected in (a) and assign them to the role(s) who will actually carry them out. 
 
-Set the goal cards aside for the second exercise, do not put them away.
+
 
 
 ## 2. Node Manager
