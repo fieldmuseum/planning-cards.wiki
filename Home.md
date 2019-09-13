@@ -3,7 +3,7 @@
 There are 2 sets of cards:
 
 ## 1. Mobilisation
-The aim of these exercises is to understand the relationships between the groups of people that will be involved with, and have an affect on, your project (either directly or indirectly). If you are doing this as a group you will need to agree at each step before proceeding. Remember though that you can always go back and rearrange things is you need to! That's why it's called planning...
+The aim of these exercises is to understand the relationships between the groups of people that will be involved with, and have an affect on, your data mobilisation project (either directly or indirectly). If you are doing this as a group you will need to agree at each step before proceeding. Remember though that you can always go back and rearrange things is you need to! That's why it's called planning...
 
 Based on your scenario or use-case you will do this in 4 steps:
 
