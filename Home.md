@@ -7,13 +7,13 @@ The aim of these exercises is to understand the relationships between the groups
 
 Based on your scenario or use-case you will do this in 4 steps:
 
-**   a) **PICK GOALS AND ASSIGN TASKS - Start by laying out the goals cards and assigning the tasks that will need to be carried out in order to achieve the goals.
+   a) PICK GOALS AND ASSIGN TASKS - Start by laying out the goals cards and assigning the tasks that will need to be carried out in order to achieve the goals.
 
-**   b) **DETERMINE STAKEHOLDERS AND ASSIGN AFFILIATIONS - Next lay out the Affiliation cards in a cirlce. Place the stakeholder cards beside the affiliation that is most fitting.
+   b) DETERMINE STAKEHOLDERS AND ASSIGN AFFILIATIONS - Next lay out the Affiliation cards in a cirlce. Place the stakeholder cards beside the affiliation that is most fitting.
 
-**   c) **SELECT ROLES AND ASSIGN TO STAKEHOLDERS  - Assign roles to stakholder group
+   c) SELECT ROLES AND ASSIGN TO STAKEHOLDERS  - Assign roles to stakholder group
 
-**   b) **ASSIGN TASKS to ROLES - Shift the tasks to the role(s) who will actually carry them out. Set the goal cards aside for the second exercise, but do not put them away.
+   b) ASSIGN TASKS to ROLES - Shift the tasks to the role(s) who will actually carry them out. Set the goal cards aside for the second exercise, but do not put them away.
 
 
 ## 2. Node Manager
