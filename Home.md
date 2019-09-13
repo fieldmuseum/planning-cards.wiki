@@ -13,7 +13,7 @@ Start by choosing the goals that need to be achieved then assign the tasks that 
 ![mobilisation planning excercise step 1](https://github.com/fieldmuseum/planning-cards/blob/master/1_GOALS2TASKS.jpg)
 
 ###    2) DETERMINE STAKEHOLDERS AND ASSIGN AFFILIATIONS 
-Now lay out the Affiliation cards in a cirlce. Decide which  stakeholders have a part to play (however small) in the project and place them beside the affiliation that is most fitting.
+Now lay out the Affiliation cards in a circle. Decide which  stakeholders have a part to play (however small) in the project and place them beside the affiliation that is most fitting.
 
 ![mobilisation planning exercise step 2a](https://github.com/fieldmuseum/planning-cards/blob/master/2a_AFFILIATIONS.jpg)
 ![mobilisation planning exercise step 2b](https://github.com/fieldmuseum/planning-cards/blob/master/2b_STAKEHOLDERS2AFFILIATIONS.jpg)
