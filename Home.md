@@ -1,6 +1,6 @@
 # Welcome to the planning-cards wiki!
 
-These cards and exercises were developed by the Field Museum Technology Department as a part of the GBIF Biodiversity Information for Development ([BID](https://www.gbif.org/programme/82243/bid-biodiversity-information-for-development)) programme workshops and continued in the Biodiversity Information Fund for Asia ([BIFA](https://www.gbif.org/programme/82629/bifa-biodiversity-information-fund-for-asia)) curriculum
+These cards and exercises were developed by the Field Museum Technology Department as a part of the [GBIF](https://gbif.org) Biodiversity Information for Development ([BID](https://www.gbif.org/programme/82243/bid-biodiversity-information-for-development)) programme workshops and continued in the Biodiversity Information Fund for Asia ([BIFA](https://www.gbif.org/programme/82629/bifa-biodiversity-information-fund-for-asia)) curriculum
 
 Refinement of the concept and its content is a collaboration of all the trainers, mentors and students who have participated in the onsite workshops around the world. Thankyou!
 
