@@ -1,6 +1,9 @@
 # Welcome to the planning-cards wiki!
 
-There are 2 exercises:
+These cards and exercises were developed by the Field Museum Technology Department as a part of the GBIF Biodiversity Information for Development (BID) programme workshops and continued in the Biodiversity Information Fund for Asia (BIFA) curriculum
+
+Refinement of the concept and its content is a collaboration of all the trainers, mentors and students who have participated in the onsite workshops around the world. Thankyou!
+
 
 ## A. Mobilisation
 The aim of these exercises is to understand the relationships between the groups of people that will be involved with, and have an affect on, your data mobilisation project (either directly or indirectly). If you are doing this as a group you will need to agree at each step before proceeding. Remember though that you can always go back and rearrange things is you need to! That's why it's called planning...
